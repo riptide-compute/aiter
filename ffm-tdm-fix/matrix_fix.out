@@ -1,0 +1,160 @@
+batch fmha_bf16_pertokenBf16_hd128_128x256 new opt=0 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 new opt=1 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 new opt=2 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 new opt=3 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 new opt=4 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 new opt=5 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 new opt=6 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 new opt=7 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 orig opt=0 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 orig opt=1 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 orig opt=2 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 orig opt=3 causal=0: rc=134 invalid type 0 
+batch fmha_bf16_pertokenBf16_hd128_128x256 orig opt=4 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 orig opt=5 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 orig opt=6 causal=0: rc=0 err=0.00250584 bad=0 nan=0 hash=51eceaf34831833d 
+batch fmha_bf16_pertokenBf16_hd128_128x256 orig opt=7 causal=0: rc=134 invalid type 0 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask new opt=0 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask new opt=1 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask new opt=2 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask new opt=3 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask new opt=4 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask new opt=5 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask new opt=6 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask new opt=7 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask orig opt=0 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask orig opt=1 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask orig opt=2 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask orig opt=3 causal=1: rc=134 invalid type 0 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask orig opt=4 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask orig opt=5 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask orig opt=6 causal=1: rc=0 err=0.002745 bad=0 nan=0 hash=86298fd32bf6a9ab 
+batch fmha_bf16_pertokenBf16_hd128_128x256_mask orig opt=7 causal=1: rc=134 invalid type 0 
+batch fmha_bf16_pertokenBf16_hd64_128x256 new opt=0 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 new opt=1 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 new opt=2 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 new opt=3 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 new opt=4 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 new opt=5 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 new opt=6 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 new opt=7 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 orig opt=0 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 orig opt=1 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 orig opt=2 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 orig opt=3 causal=0: rc=134 invalid type 0 
+batch fmha_bf16_pertokenBf16_hd64_128x256 orig opt=4 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 orig opt=5 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 orig opt=6 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=eff72178d7c2a33b 
+batch fmha_bf16_pertokenBf16_hd64_128x256 orig opt=7 causal=0: rc=134 invalid type 0 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask new opt=0 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask new opt=1 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask new opt=2 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask new opt=3 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask new opt=4 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask new opt=5 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask new opt=6 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask new opt=7 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask orig opt=0 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask orig opt=1 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask orig opt=2 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask orig opt=3 causal=1: rc=134 invalid type 0 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask orig opt=4 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask orig opt=5 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask orig opt=6 causal=1: rc=0 err=0.00256128 bad=0 nan=0 hash=abfa0ad979a8c04f 
+batch fmha_bf16_pertokenBf16_hd64_128x256_mask orig opt=7 causal=1: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen new opt=0 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen new opt=1 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen new opt=2 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen new opt=3 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen new opt=4 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen new opt=5 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen new opt=6 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen new opt=7 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen orig opt=0 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen orig opt=1 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen orig opt=2 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen orig opt=3 causal=1: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen orig opt=4 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen orig opt=5 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen orig opt=6 causal=1: rc=0 err=0.0028365 bad=0 nan=0 hash=b6c747977bfeec00 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_mask_varlen orig opt=7 causal=1: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen new opt=0 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen new opt=1 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen new opt=2 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen new opt=3 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen new opt=4 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen new opt=5 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen new opt=6 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen new opt=7 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen orig opt=0 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen orig opt=1 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen orig opt=2 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen orig opt=3 causal=0: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen orig opt=4 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen orig opt=5 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen orig opt=6 causal=0: rc=0 err=0.00277913 bad=0 nan=0 hash=e5ba859aeb49a08c 
+varlen fmha_bf16_pertokenBf16_hd128_128x256_varlen orig opt=7 causal=0: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen new opt=0 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen new opt=1 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen new opt=2 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen new opt=3 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=faa40814b206aa85 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen new opt=4 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen new opt=5 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen new opt=6 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen new opt=7 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=faa40814b206aa85 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen orig opt=0 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen orig opt=1 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen orig opt=2 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen orig opt=3 causal=1: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen orig opt=4 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen orig opt=5 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen orig opt=6 causal=1: rc=0 err=0.00231832 bad=0 nan=0 hash=54d8a4098e709db9 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_mask_varlen orig opt=7 causal=1: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen new opt=0 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen new opt=1 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen new opt=2 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen new opt=3 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=8c7dcac6f053b295 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen new opt=4 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen new opt=5 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen new opt=6 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen new opt=7 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=8c7dcac6f053b295 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen orig opt=0 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen orig opt=1 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen orig opt=2 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen orig opt=3 causal=0: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen orig opt=4 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen orig opt=5 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen orig opt=6 causal=0: rc=0 err=0.00122286 bad=0 nan=0 hash=38f138e04a363f57 
+varlen fmha_bf16_pertokenBf16_hd192x128_128x128_varlen orig opt=7 causal=0: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen new opt=0 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen new opt=1 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen new opt=2 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen new opt=3 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen new opt=4 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen new opt=5 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen new opt=6 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen new opt=7 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen orig opt=0 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen orig opt=1 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen orig opt=2 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen orig opt=3 causal=1: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen orig opt=4 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen orig opt=5 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen orig opt=6 causal=1: rc=0 err=0.0025942 bad=0 nan=0 hash=fc5778c206da3e0a 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_mask_varlen orig opt=7 causal=1: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen new opt=0 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen new opt=1 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen new opt=2 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen new opt=3 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen new opt=4 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen new opt=5 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen new opt=6 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen new opt=7 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen orig opt=0 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen orig opt=1 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen orig opt=2 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen orig opt=3 causal=0: rc=134 invalid type 0 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen orig opt=4 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen orig opt=5 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen orig opt=6 causal=0: rc=0 err=0.00230993 bad=0 nan=0 hash=9e8134f564a3f931 
+varlen fmha_bf16_pertokenBf16_hd64_128x256_varlen orig opt=7 causal=0: rc=134 invalid type 0 
